@@ -1,16 +1,14 @@
-## Hi there 👋
+# Bonjour, moi c’est 0xh06 👋
 
-<!--
-**0xh06/0xh06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je crée des applications et des interfaces web, avec un intérêt particulier pour les outils d’apprentissage et les expériences interactives.
 
-Here are some ideas to get you started:
+## Projets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[SmartStudy AI](https://github.com/0xh06/project-fin-de-semestre)** — application d’étude avec analyse de PDF, chat IA, révisions adaptatives, suivi de progression et cartes mentales. [Voir la démo](https://project-fin-de-semestre.vercel.app)
+- **[CodeLearn Pro](https://github.com/0xh06/codeLearn)** — plateforme pour apprendre les algorithmes et la programmation, développée avec React, Vite, TypeScript et Tailwind CSS.
+- **[Mon portfolio](https://github.com/0xh06/portfolio1)** — présentation de mes projets et de mon travail sur le web. [Voir le site](https://portfolio1-psi-orcin.vercel.app)
+- **[LuxeHost](https://github.com/0xh06/luxehost)** — site vitrine responsive pour une conciergerie Airbnb. [Voir le site](https://taha-sage-theta.vercel.app)
+
+## Technologies utilisées
+
+React · TypeScript · Vite · Next.js · Tailwind CSS · C · HTML · CSS · JavaScript
